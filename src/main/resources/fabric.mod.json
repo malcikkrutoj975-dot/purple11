@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "crimsonstorm",
+  "version": "${version}",
+  "name": "Crimson Storm",
+  "description": "100% custom OpenGL 3D crimson lightning VFX, energy shards, ground shockwaves, impact flashes, and anime combat abilities for Minecraft 1.21.1 (Zero vanilla particles).",
+  "authors": [
+    "CrimsonStormDev"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.crimsonstorm.CrimsonStormMod"
+    ],
+    "client": [
+      "com.example.crimsonstorm.CrimsonStormClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

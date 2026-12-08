@@ -1,0 +1,12 @@
+{
+  "item.crimsonstorm.crimson_gauntlet": "Багровая Перчатка Шторма",
+  "key.crimsonstorm.nova": "Кровавый Шторм (АоЕ разряд)",
+  "key.crimsonstorm.flash_step": "Багровый Блиц-Шаг (Телепорт-удар)",
+  "key.crimsonstorm.cataclysm": "Багровый Катаклизм (Ульта с неба)",
+  "category.crimsonstorm.main": "Crimson Storm",
+  "tooltip.crimsonstorm.crimson_gauntlet.line1": "⚡ Пробуждённая Сила Багровой Молнии",
+  "tooltip.crimsonstorm.crimson_gauntlet.line2": "ЛКМ / ПКМ — Удар и Алый Рывок с дугами молний",
+  "tooltip.crimsonstorm.crimson_gauntlet.line3": "Shift + ПКМ — Чёрно-Багровая Молния Суда",
+  "tooltip.crimsonstorm.crimson_gauntlet.line4": "R — Кровавый Шторм | G — Блиц-Шаг за спину",
+  "tooltip.crimsonstorm.crimson_gauntlet.line5": "V — Ульта: Багровый Катаклизм (5 ударов с неба)"
+}

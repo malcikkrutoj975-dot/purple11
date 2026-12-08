@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RNR",
+    "NGN",
+    "RNR"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "G": {
+      "item": "minecraft:lightning_rod"
+    }
+  },
+  "result": {
+    "id": "crimsonstorm:crimson_gauntlet",
+    "count": 1
+  }
+}

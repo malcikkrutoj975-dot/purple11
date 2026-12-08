@@ -1,0 +1,12 @@
+{
+  "item.crimsonstorm.crimson_gauntlet": "Crimson Storm Gauntlet",
+  "key.crimsonstorm.nova": "Crimson Nova (AoE Discharge)",
+  "key.crimsonstorm.flash_step": "Crimson Flash Step (Blink Strike)",
+  "key.crimsonstorm.cataclysm": "Crimson Cataclysm (Sky Ultimate)",
+  "category.crimsonstorm.main": "Crimson Storm",
+  "tooltip.crimsonstorm.crimson_gauntlet.line1": "⚡ Awakened Power of Crimson Lightning",
+  "tooltip.crimsonstorm.crimson_gauntlet.line2": "LMB / RMB — Lightning Strike & Crimson Surge Dash",
+  "tooltip.crimsonstorm.crimson_gauntlet.line3": "Shift + RMB — Black-Crimson Judgment (Heavy Knockback)",
+  "tooltip.crimsonstorm.crimson_gauntlet.line4": "R — Crimson Nova | G — Flash Step Behind Target",
+  "tooltip.crimsonstorm.crimson_gauntlet.line5": "V — Ultimate: Crimson Cataclysm (5 Sky Pillars)"
+}
